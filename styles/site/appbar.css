@@ -1,0 +1,21 @@
+/* The ordering app's tab bar and bag note on the brand pages (js/appbar.js). */
+.abar { display: none; }
+@media (max-width: 1023px) {
+  .abar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 48; height: calc(74px + env(safe-area-inset-bottom, 0px)); padding: 8px 8px calc(10px + env(safe-area-inset-bottom, 0px)); display: flex; align-items: center; justify-content: space-around; background: rgba(255, 255, 255, .97); box-shadow: 0 -1px 0 rgba(77, 32, 28, .1), 0 -10px 30px rgba(77, 32, 28, .06); }
+  .abar a { width: 60px; display: flex; flex-direction: column; align-items: center; gap: 4px; font: 600 10.5px/1 var(--font-inter), "Inter", sans-serif; color: #876961; text-decoration: none; }
+  .abar svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .abar .abar-bag { position: relative; width: 116px; height: 52px; margin-top: -4px; border-radius: 999px; background: #E30613; color: #fff; flex-direction: row; justify-content: center; gap: 8px; font: 600 15px/1 var(--font-inter), "Inter", sans-serif; box-shadow: 0 10px 22px rgba(227, 6, 19, .3); }
+  .abar .abar-bag.full { font-size: 16px; }
+  .abar em { position: absolute; top: -6px; right: 4px; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 11px; background: #FFE9BD; color: #B00510; font: 600 12px/22px var(--font-inter), "Inter", sans-serif; font-style: normal; text-align: center; box-shadow: 0 0 0 2px #fff; }
+  body.has-abar { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+  .abar-toast { bottom: calc(86px + env(safe-area-inset-bottom, 0px)) !important; }
+}
+.picks { display: none !important; }
+body.has-picks main { padding-bottom: 0 !important; }
+.abar-toast { position: fixed; left: 50%; bottom: 24px; z-index: 60; width: min(440px, calc(100% - 24px)); display: flex; align-items: center; gap: 12px; padding: 12px 12px 12px 16px; border-radius: 18px; background: #4D201C; color: #fff; box-shadow: 0 16px 30px rgba(42, 21, 18, .35); transform: translate(-50%, 160%); opacity: 0; transition: transform .45s cubic-bezier(.34, 1.4, .5, 1), opacity .3s; pointer-events: none; font-family: var(--font-inter), "Inter", sans-serif; }
+.abar-toast.on { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
+.abar-toast span { flex: 1; min-width: 0; }
+.abar-toast b { display: block; font: 600 14px/1.2 var(--font-inter), "Inter", sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.abar-toast small { display: block; font: 500 12px/1.25 var(--font-inter), "Inter", sans-serif; color: #FFE9BD; }
+.abar-toast a { flex: none; color: #FFE9BD; font: 600 12px/1 var(--font-inter), "Inter", sans-serif; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; padding: 10px 6px; }
+.abar-fly { position: fixed; z-index: 70; pointer-events: none; object-fit: contain; filter: drop-shadow(0 10px 12px rgba(0, 0, 0, .3)); }

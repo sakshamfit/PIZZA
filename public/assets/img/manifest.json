@@ -1,0 +1,175 @@
+{
+ "lady": {
+  "w": 1506,
+  "h": 1500
+ },
+ "pizza_on_lady": [
+  0.4945,
+  0.7849,
+  0.4427,
+  0.1581,
+  0.7
+ ],
+ "pizza": {
+  "w": 1300,
+  "h": 1301
+ },
+ "toppings": [
+  {
+   "name": "pepperoni-1",
+   "kind": "pepperoni",
+   "w": 296,
+   "h": 293
+  },
+  {
+   "name": "pepperoni-2",
+   "kind": "pepperoni",
+   "w": 276,
+   "h": 284
+  },
+  {
+   "name": "pepperoni-3",
+   "kind": "pepperoni",
+   "w": 273,
+   "h": 292
+  },
+  {
+   "name": "pepperoni-4",
+   "kind": "pepperoni",
+   "w": 286,
+   "h": 287
+  },
+  {
+   "name": "basil-1",
+   "kind": "basil",
+   "w": 206,
+   "h": 300
+  },
+  {
+   "name": "basil-2",
+   "kind": "basil",
+   "w": 211,
+   "h": 292
+  },
+  {
+   "name": "basil-3",
+   "kind": "basil",
+   "w": 159,
+   "h": 221
+  },
+  {
+   "name": "basil-4",
+   "kind": "basil",
+   "w": 129,
+   "h": 167
+  },
+  {
+   "name": "mushroom-1",
+   "kind": "mushroom",
+   "w": 300,
+   "h": 244
+  },
+  {
+   "name": "mushroom-2",
+   "kind": "mushroom",
+   "w": 300,
+   "h": 252
+  },
+  {
+   "name": "mushroom-3",
+   "kind": "mushroom",
+   "w": 291,
+   "h": 289
+  },
+  {
+   "name": "olive-1",
+   "kind": "olive",
+   "w": 219,
+   "h": 230
+  },
+  {
+   "name": "olive-2",
+   "kind": "olive",
+   "w": 221,
+   "h": 218
+  },
+  {
+   "name": "olive-3",
+   "kind": "olive",
+   "w": 215,
+   "h": 215
+  },
+  {
+   "name": "olive-4",
+   "kind": "olive",
+   "w": 216,
+   "h": 218
+  },
+  {
+   "name": "tomato-1",
+   "kind": "tomato",
+   "w": 280,
+   "h": 290
+  },
+  {
+   "name": "tomato-2",
+   "kind": "tomato",
+   "w": 284,
+   "h": 274
+  },
+  {
+   "name": "tomato-3",
+   "kind": "tomato",
+   "w": 275,
+   "h": 279
+  },
+  {
+   "name": "pepper-1",
+   "kind": "pepper",
+   "w": 300,
+   "h": 278
+  },
+  {
+   "name": "pepper-2",
+   "kind": "pepper",
+   "w": 297,
+   "h": 300
+  },
+  {
+   "name": "pepper-3",
+   "kind": "pepper",
+   "w": 300,
+   "h": 290
+  },
+  {
+   "name": "mozzarella-1",
+   "kind": "mozzarella",
+   "w": 269,
+   "h": 257
+  },
+  {
+   "name": "mozzarella-2",
+   "kind": "mozzarella",
+   "w": 254,
+   "h": 246
+  },
+  {
+   "name": "mozzarella-3",
+   "kind": "mozzarella",
+   "w": 260,
+   "h": 249
+  },
+  {
+   "name": "chilli-1",
+   "kind": "chilli",
+   "w": 300,
+   "h": 159
+  },
+  {
+   "name": "chilli-2",
+   "kind": "chilli",
+   "w": 300,
+   "h": 142
+  }
+ ]
+}

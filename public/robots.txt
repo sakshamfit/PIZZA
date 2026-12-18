@@ -1,0 +1,18 @@
+# Still a preview build: search engines stay out, but link previews (chat apps and social sites) may read the pages.
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: meta-externalagent
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Slackbot
+User-agent: Slackbot-LinkExpanding
+User-agent: WhatsApp
+User-agent: TelegramBot
+User-agent: Discordbot
+User-agent: SkypeUriPreview
+User-agent: Pinterestbot
+User-agent: redditbot
+Allow: /
+
+User-agent: *
+Disallow: /

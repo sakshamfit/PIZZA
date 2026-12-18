@@ -1,0 +1,77 @@
+/* Offers page: spin the deal pizza; the winning slice lifts out and its deal opens. */
+.spin { position: relative; overflow: hidden; background: var(--green-deep); color: var(--cream); min-height: min(100svh, 1000px); padding: clamp(104px, 12vh, 140px) 0 clamp(50px, 7vh, 90px); display: flex; align-items: center; }
+.spin-rows { position: absolute; inset: -30% -10%; transform: rotate(-7deg); display: flex; flex-direction: column; justify-content: center; pointer-events: none; }
+.spin-rows div { white-space: nowrap; width: max-content; font: 900 clamp(5rem, 16vw, 17rem)/.84 var(--display); text-transform: uppercase; color: rgba(255, 233, 189, .07); animation: oRowL 80s linear infinite; }
+.spin-rows div.o { color: transparent; -webkit-text-stroke: 2px rgba(255, 233, 189, .16); animation-name: oRowR; }
+@keyframes oRowL { to { translate: -50% 0; } }
+@keyframes oRowR { from { translate: -50% 0; } to { translate: 0 0; } }
+.spin-grid { position: relative; display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(20px, 3vw, 44px); align-items: center; }
+.spin-copy .kicker { opacity: .8; }
+.spin-copy h1 { font: 900 clamp(3.2rem, 6.4vw, 7.4rem)/.86 var(--display); text-transform: uppercase; margin: 18px 0; text-wrap: balance; }
+.spin-copy h1 em { font-style: normal; color: transparent; -webkit-text-stroke: clamp(1.5px, .2vw, 2.5px) var(--cream); }
+.spin-copy .lede { max-width: 26em; margin-bottom: 26px; opacity: .92; }
+.spin-copy .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.spin-copy .pills span { line-height: 0; font-size: 1.1em; }
+.spin-wheel-wrap { display: grid; justify-items: center; }
+.spin-wheel { position: relative; width: min(100%, 600px, 66vh); aspect-ratio: 1; touch-action: none; cursor: grab; border-radius: 50%; outline: none; user-select: none; -webkit-user-select: none; }
+.spin-wheel:focus-visible { outline: 3px solid var(--cream); outline-offset: 6px; }
+.spin-wheel.drag { cursor: grabbing; }
+.sw-rot { position: absolute; inset: 0; will-change: transform; }
+.sw-pie, .sw-slice { position: absolute; left: 6.25%; top: 6.25%; width: 87.5%; height: 87.5%; -webkit-user-drag: none; pointer-events: none; }
+.sw-pie { filter: drop-shadow(0 30px 40px rgba(0, 0, 0, .5)); }
+.sw-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sw-hole { fill: #071804; opacity: 0; transition: opacity .3s; }
+.sw-hole.on { opacity: 1; }
+.sw-line { stroke: var(--green-deep); stroke-width: 7; stroke-linecap: round; }
+.sw-tag rect { fill: var(--cream); } .sw-tag text { font: 900 26px/1 var(--display); fill: var(--ink); letter-spacing: .5px; }
+.sw-tag.on rect { fill: var(--red); } .sw-tag.on text { fill: var(--white); }
+.sw-slice { opacity: 0; transition: transform .7s var(--ease), opacity .15s, filter .7s; }
+.sw-slice.up { opacity: 1; filter: drop-shadow(0 24px 22px rgba(0, 0, 0, .55)); }
+.sw-pointer { position: absolute; z-index: 3; left: 50%; top: -3%; translate: -50% 0; width: 0; height: 0; border-left: clamp(12px, 1.6vw, 18px) solid transparent; border-right: clamp(12px, 1.6vw, 18px) solid transparent; border-top: clamp(22px, 2.8vw, 32px) solid var(--cream); filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .4)); }
+.sw-hint { position: absolute; z-index: 3; left: 50%; bottom: -1%; translate: -50% 0; font: 600 .72rem/1 var(--body); letter-spacing: .14em; text-transform: uppercase; background: var(--cream); color: var(--green-deep); padding: .7em 1.1em; border-radius: 999px; transition: opacity .4s; pointer-events: none; }
+.spin-wheel.used .sw-hint { opacity: 0; }
+.spin-side { min-height: 31em; display: grid; align-content: center; }
+.spin-side-k { opacity: .7; margin-bottom: 10px; }
+.spin-list { display: grid; }
+.spin-list button { width: 100%; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; text-align: left; background: none; border: 0; border-bottom: 1.5px solid rgba(255, 233, 189, .18); padding: 12px 0; color: inherit; cursor: pointer; opacity: .62; transition: opacity .25s, padding .3s var(--ease); }
+.spin-list button span { font: 900 clamp(1.15rem, 1.6vw, 1.6rem)/1.05 var(--display); text-transform: uppercase; }
+.spin-list button b { font: 600 .7rem/1.2 var(--body); letter-spacing: .1em; text-transform: uppercase; text-align: right; }
+.spin-list button:hover, .spin-list button.on { opacity: 1; padding-left: 8px; }
+.spin-side.has-deal .spin-list, .spin-side.has-deal .spin-side-k { display: none; }
+.deal { position: relative; background: var(--cream); color: var(--ink); border-radius: 24px; padding: clamp(22px, 2.6vw, 34px); box-shadow: 0 30px 60px rgba(0, 0, 0, .35); outline: none; animation: dealIn .6s var(--ease); }
+.deal[hidden] { display: none; }
+@keyframes dealIn { from { opacity: 0; transform: translateY(30px) rotate(3deg) scale(.95); } }
+.deal .kicker { color: var(--red-deep); }
+.deal-big { display: flex; align-items: flex-end; gap: 12px; margin: 10px 0 6px; flex-wrap: wrap; }
+.deal-big strong { font: 900 clamp(4rem, 6.6vw, 6.6rem)/.84 var(--display); color: var(--red); }
+.deal-big span { font: 900 clamp(1.3rem, 1.9vw, 1.9rem)/.95 var(--display); text-transform: uppercase; padding-bottom: .25em; max-width: 8em; }
+.deal h2 { font-size: clamp(1.6rem, 2.4vw, 2.4rem); margin: 8px 0; }
+.deal > p:not(.kicker):not(.deal-big):not(.pills):not(.deal-fine) { font-weight: 600; }
+.deal .codes { margin-top: 14px; }
+.deal-fine { font-size: .78rem; opacity: .7; margin: 12px 0 16px; }
+.deal .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.deal .pills span { line-height: 0; font-size: 1.1em; }
+@media (max-width: 1099px) {
+  .spin-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .spin-side { grid-column: 1 / -1; min-height: 0; }
+  .spin-list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); column-gap: 24px; }
+}
+@media (max-width: 899px) {
+  .spin { min-height: 0; padding-top: 100px; }
+  .spin-grid { grid-template-columns: 1fr; gap: 26px; }
+  .spin-copy { text-align: center; }
+  .spin-copy .lede { margin-inline: auto; }
+  .spin-copy .pills { justify-content: center; }
+  .spin-wheel { width: min(86vw, 520px); }
+}
+@media (prefers-reduced-motion: reduce) { .spin-rows div { animation: none; } .deal { animation: none; } }
+
+/* all offers: the ad pictures from sanpeggiopizza.com/offers */
+.s-ads { padding: clamp(60px, 8vw, 110px) 0 clamp(20px, 3vw, 40px); }
+.ads { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(14px, 2vw, 26px); }
+.ads a { display: block; text-decoration: none; color: var(--ink); }
+.ads img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; box-shadow: 0 16px 30px rgba(77, 32, 28, .16); transition: transform .5s var(--ease), box-shadow .5s; }
+.ads a:hover img { transform: translateY(-6px) rotate(-1deg); box-shadow: 0 26px 40px rgba(77, 32, 28, .22); }
+.ads span { display: block; margin-top: 12px; font: 700 clamp(.95rem, 1.2vw, 1.1rem)/1.25 var(--body); color: var(--red); }
+.ads b { display: block; margin-top: 4px; font: 600 .78rem/1 var(--body); letter-spacing: .1em; text-transform: uppercase; }
+@media (max-width: 899px) { .ads { grid-template-columns: repeat(2, 1fr); } }
