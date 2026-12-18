@@ -1,0 +1,2373 @@
+{
+"shared": {
+"name": "On every page",
+"title": "",
+"description": "",
+"fields": [
+{
+"k": "tbdeec6d37e",
+"type": "text",
+"v": "Happiness is *handmade.*",
+"part": "order",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t0eeec270d7",
+"type": "text",
+"v": "Order now",
+"part": "order",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t6ec4b65c3c",
+"type": "text",
+"v": "Psst, the toppings below are yours to toss around",
+"part": "order",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t54135155f8",
+"type": "text",
+"v": "Make it yours",
+"part": "build-teaser",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ta4ad707649",
+"type": "text",
+"v": "Build *your own.*",
+"part": "build-teaser",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "tbd3d84b3c8",
+"type": "text",
+"v": "4 sizes, 3 crusts, 20 toppings. Watch every topping land, then order it.",
+"part": "build-teaser",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t676917bd53",
+"type": "text",
+"v": "Open the builder",
+"part": "build-teaser",
+"tag": "span",
+"alt": ""
+}
+]
+},
+"our-story": {
+"name": "Our story",
+"title": "Our Story | Sanpeggio’s Pizza | Handmade is Happiness",
+"description": "In 2000, brothers Pat and Mike Sanford and their friend Tim Pegg opened one small pizzeria in Chelsea, Alabama. Today: seven neighborhood locations.",
+"fields": [
+{
+"k": "t9465593c47",
+"type": "text",
+"v": "Our story · Chelsea, Alabama",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tb48bdaa9a9",
+"type": "text",
+"v": "Born in Chelsea. *Baked for neighbors.*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "t624edbb085",
+"type": "text",
+"v": "What started as one small pizzeria in Chelsea, Alabama, grew from a kitchen table idea into a neighborhood tradition.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t9297ab4ca3",
+"type": "text",
+"v": "Read the story",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t42a9a87497",
+"type": "text",
+"v": "Meet the team",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "i95ae4a1e3f",
+"type": "image",
+"v": "assets/img/pages/story-chelsea.webp",
+"part": "top",
+"tag": "img",
+"alt": "An illustrated map of Chelsea, Alabama with the first Sanpeggio’s building"
+},
+{
+"k": "i4ad65b6559",
+"type": "image",
+"v": "assets/img/pages/story-bg.webp",
+"part": "top",
+"tag": "img",
+"alt": "A newspaper clipping about Sanpeggio’s adding a fourth site"
+},
+{
+"k": "te8d424d975",
+"type": "text",
+"v": "Where it began",
+"part": "begin",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t3557800834",
+"type": "text",
+"v": "The story of Sanpeggio’s begins with a craving for something real. In 2000, brothers Pat and Mike Sanford and their friend Tim Pegg could not find the homestyle pizzas they missed. So they made it themselves. What started as one small pizzeria in Chelsea, Alabama, grew from a kitchen table idea into a neighborhood tradition.",
+"part": "begin",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t31942632b2",
+"type": "text",
+"v": "The first pizzeria opens in Chelsea, Alabama",
+"part": "s-nums",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "tdd92608112",
+"type": "text",
+"v": "Pat, Mike and Tim, who could not find the pizza they missed",
+"part": "s-nums",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t2b77a5a466",
+"type": "text",
+"v": "Neighborhood locations today",
+"part": "s-nums",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "tfe69de86de",
+"type": "text",
+"v": "Years of hand-tossed dough",
+"part": "s-nums",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t4dc8875c49",
+"type": "text",
+"v": "What we stand for",
+"part": "s-chapters",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t7f018c1421",
+"type": "text",
+"v": "Made by hand, *every single day.*",
+"part": "s-chapters",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t228609e071",
+"type": "text",
+"v": "Honest Craft",
+"part": "s-chapters",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t636e63d9f2",
+"type": "text",
+"v": "From the first day, we kept one promise: every pie would be made by hand. Dough is hand-tossed every morning. Sauce is simmered from recipes tested at the stove. Toppings are chosen for flavour and integrity. We never trade speed for care. That is how a simple pie becomes a memory.",
+"part": "s-chapters",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i5d4da55569",
+"type": "image",
+"v": "assets/img/pages/story-branding.webp",
+"part": "s-chapters",
+"tag": "img",
+"alt": "A Sanpeggio’s team member holding up a slice with a long cheese pull"
+},
+{
+"k": "td9910d52c6",
+"type": "text",
+"v": "The Neighborhood",
+"part": "s-chapters",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t31323b29d2",
+"type": "text",
+"v": "Sanpeggio’s is not a faceless chain. We are your neighbors. We are the people who deliver your dinner, who remember your order, and who are proud to serve the community that raised us. Across seven locations, we focus on serving our neighborhoods well.",
+"part": "s-chapters",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i8a98450f10",
+"type": "image",
+"v": "assets/img/pages/facade-banner.webp",
+"part": "s-chapters",
+"tag": "img",
+"alt": "A Sanpeggio’s Pizza restaurant building"
+},
+{
+"k": "t547530e896",
+"type": "text",
+"v": "The promise",
+"part": "s-chapters",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t14f17e140d",
+"type": "text",
+"v": "We make what matters: food that feels familiar yet special, made fresh daily, served with warmth, and always dependable. Happiness is handmade. That is the promise we bake into every pizza.",
+"part": "s-chapters",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "iacd094f349",
+"type": "image",
+"v": "assets/img/toss-shirt.webp",
+"part": "s-chapters",
+"tag": "img",
+"alt": "A pizza maker in a Happiness is Handmade shirt tossing dough"
+},
+{
+"k": "t758359cc43",
+"type": "text",
+"v": "Founders note",
+"part": "s-chapters",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t26adcd9dfa",
+"type": "text",
+"v": "Pat, Mike, and Tim built this place from hunger and heart. Today, their belief guides us: make honest food, treat people well, and never stop caring about how a meal is made.",
+"part": "s-chapters",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ta85b85ee09",
+"type": "text",
+"v": "Our team",
+"part": "team",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t82589f6524",
+"type": "text",
+"v": "The people behind *every pie.*",
+"part": "team",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "ic94761ed38",
+"type": "image",
+"v": "assets/img/pages/team-1.webp",
+"part": "team",
+"tag": "img",
+"alt": "Amareshwari K"
+},
+{
+"k": "t305f2ec87d",
+"type": "text",
+"v": "Amareshwari K",
+"part": "team",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "t6038615f1a",
+"type": "text",
+"v": "Chief Executive Officer",
+"part": "team",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i32878f56ff",
+"type": "image",
+"v": "assets/img/pages/team-2.webp",
+"part": "team",
+"tag": "img",
+"alt": "Sravan Kumar"
+},
+{
+"k": "t02e393cb87",
+"type": "text",
+"v": "Sravan Kumar",
+"part": "team",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "tf503da15a1",
+"type": "text",
+"v": "Chief Data Officer / Chief Technology Officer",
+"part": "team",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ia352e26f5f",
+"type": "image",
+"v": "assets/img/pages/team-3.webp",
+"part": "team",
+"tag": "img",
+"alt": "Angela Ortino"
+},
+{
+"k": "t2296968977",
+"type": "text",
+"v": "Angela Ortino",
+"part": "team",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "td4fa43ad5a",
+"type": "text",
+"v": "Training / Quality Control Director",
+"part": "team",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ib22538335d",
+"type": "image",
+"v": "assets/img/pages/team-4.webp",
+"part": "team",
+"tag": "img",
+"alt": "Tushar Kalawatia"
+},
+{
+"k": "t97df1cf102",
+"type": "text",
+"v": "Tushar Kalawatia",
+"part": "team",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "t997906d956",
+"type": "text",
+"v": "Branding Director",
+"part": "team",
+"tag": "p",
+"alt": ""
+}
+]
+},
+"build": {
+"name": "Build Your Own",
+"title": "Build Your Own Pizza | Sanpeggio’s Pizza",
+"description": "Build your own Sanpeggio’s pizza: 4 sizes, 3 crusts and 20 toppings on hand-tossed New York-style dough.",
+"fields": [
+{
+"k": "ta4ad707649",
+"type": "text",
+"v": "Build *your own.*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "taef960ba85",
+"type": "text",
+"v": "Hand-tossed New York-style crust, homemade sauce and melty cheese. Pick a size and a crust, then pile it on.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i4fbdf81704",
+"type": "image",
+"v": "assets/img/cheese-pie.webp",
+"part": "top",
+"tag": "img",
+"alt": "A cheese pizza that grows with the size you pick"
+},
+{
+"k": "tf72cda634b",
+"type": "text",
+"v": "1 · Choose your size",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t91cecb5324",
+"type": "text",
+"v": "2 · Choose your crust",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t35c6f139c0",
+"type": "text",
+"v": "3 · Choose your toppings",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t424821fc1b",
+"type": "text",
+"v": "Not sure yet?",
+"part": "bd-more",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tb2bc2eae8b",
+"type": "text",
+"v": "Or pick a *favourite.*",
+"part": "bd-more",
+"tag": "h2",
+"alt": ""
+}
+]
+},
+"menu": {
+"name": "Full menu",
+"title": "MENU | Sanpeggio’s Pizza | Pizza, Wings, Pasta & More",
+"description": "Homestyle pizza, neighborhood favorites, pastas, calzones, salads, subs, wings, breads and desserts.",
+"fields": [
+{
+"k": "t1fc766dbc3",
+"type": "text",
+"v": "Homestyle pizza since 2000",
+"part": "top",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t8bf5dca7e6",
+"type": "text",
+"v": "Our *menu.*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "t023d1db11a",
+"type": "text",
+"v": "Hand-tossed, authentic New York-style crust, homemade tomato sauce, high-quality meats, a medley of melty cheeses and locally sourced veggies.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tcf3242af56",
+"type": "text",
+"v": "Spin the wheel",
+"part": "top",
+"tag": "button",
+"alt": ""
+},
+{
+"k": "t5892eb8d35",
+"type": "text",
+"v": "See every pizza",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "ibbcad50f1c",
+"type": "image",
+"v": "assets/img/pizza.webp",
+"part": "top",
+"tag": "img",
+"alt": "A pepperoni pizza"
+},
+{
+"k": "t6bb55ccfa1",
+"type": "text",
+"v": "02 / 11 · Neighborhood Favorites",
+"part": "m-pies",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t848633071b",
+"type": "text",
+"v": "Super-Duper Supreme",
+"part": "m-pies",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "i90015a5044",
+"type": "image",
+"v": "assets/img/menu/superduper.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i2ccd64b3b9",
+"type": "image",
+"v": "assets/img/favs/mr-meaty.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "ib8999345a9",
+"type": "image",
+"v": "assets/img/favs/supreme.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i91de7c7ff6",
+"type": "image",
+"v": "assets/img/favs/veggie.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i2b098f04cc",
+"type": "image",
+"v": "assets/img/favs/tikka.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i548a8d92cb",
+"type": "image",
+"v": "assets/img/favs/hawaiian.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "ied2be18d22",
+"type": "image",
+"v": "assets/img/menu/fajita.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i39050257ff",
+"type": "image",
+"v": "assets/img/favs/meatballs.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i5300e39870",
+"type": "image",
+"v": "assets/img/menu/bbq.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i274b5a9086",
+"type": "image",
+"v": "assets/img/menu/buffalo.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i48abd0b665",
+"type": "image",
+"v": "assets/img/menu/white.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i7f785406d8",
+"type": "image",
+"v": "assets/img/menu/alfredo.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "i26b80201ee",
+"type": "image",
+"v": "assets/img/menu/pesto.webp",
+"part": "m-pies",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "t6b698f8de7",
+"type": "text",
+"v": "Watch it build",
+"part": "m-pies",
+"tag": "button",
+"alt": ""
+},
+{
+"k": "ta28bbe6d85",
+"type": "text",
+"v": "Add to my picks",
+"part": "m-pies",
+"tag": "button",
+"alt": ""
+},
+{
+"k": "t072ff25dbc",
+"type": "text",
+"v": "04 / 11 · Pastas",
+"part": "m-pastas",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t7ee0f4f8ee",
+"type": "text",
+"v": "Pastas",
+"part": "m-pastas",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t059a7a2320",
+"type": "text",
+"v": "Add meat to your pasta: Meatball $3.99 | Chicken $4.49",
+"part": "m-pastas",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i68d0579338",
+"type": "image",
+"v": "assets/img/menu/pasta.webp",
+"part": "m-pastas",
+"tag": "img",
+"alt": "A bowl of spaghetti with meatballs and garlic bread"
+},
+{
+"k": "t8c9ac67f6c",
+"type": "text",
+"v": "05 / 11 · Calzones",
+"part": "m-calzones",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t0ef724c66e",
+"type": "text",
+"v": "Calzones",
+"part": "m-calzones",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "tfe3898a24a",
+"type": "text",
+"v": "Toppings $1.50 | Extra Cheese $1.75",
+"part": "m-calzones",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i1eb933c4f0",
+"type": "image",
+"v": "assets/img/menu/calzone.webp",
+"part": "m-calzones",
+"tag": "img",
+"alt": "A golden calzone cut open, with marinara dip"
+},
+{
+"k": "tac66c29738",
+"type": "text",
+"v": "06 / 11 · Salads",
+"part": "m-salads",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t0a0c7ae4bc",
+"type": "text",
+"v": "Salads",
+"part": "m-salads",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "tbf5d36c28a",
+"type": "text",
+"v": "Add chicken: small $2.49 | large $2.99. Dressing: Ranch, Greek | Extra dressing $0.75. Extra feta: small $1.00 | large $1.75",
+"part": "m-salads",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i3f6e724101",
+"type": "image",
+"v": "assets/img/menu/salad.webp",
+"part": "m-salads",
+"tag": "img",
+"alt": "A Greek salad with feta, olives and pepperoncini"
+},
+{
+"k": "t4e04684be4",
+"type": "text",
+"v": "07 / 11 · Subs",
+"part": "m-subs",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tce88135aa0",
+"type": "text",
+"v": "Subs",
+"part": "m-subs",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t1b129fb298",
+"type": "text",
+"v": "Extra Cheese $2.00",
+"part": "m-subs",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i3331904bf3",
+"type": "image",
+"v": "assets/img/menu/sub.webp",
+"part": "m-subs",
+"tag": "img",
+"alt": "An Italian sub cut in half"
+},
+{
+"k": "ta7c66fb330",
+"type": "text",
+"v": "08 / 11 · Wings",
+"part": "m-wings",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tdaaf17ba04",
+"type": "text",
+"v": "Wings",
+"part": "m-wings",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t57b93a03a3",
+"type": "text",
+"v": "Pick your flavour: Mild Buffalo / Hot Buffalo / Parmesan Garlic / Lemon Pepper / Mango Habanero. Additional Ranch Dip $0.75",
+"part": "m-wings",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "iec563ebf22",
+"type": "image",
+"v": "assets/img/menu/wings.webp",
+"part": "m-wings",
+"tag": "img",
+"alt": "Buffalo wings with celery and ranch"
+},
+{
+"k": "t0b6f78bc63",
+"type": "text",
+"v": "09 / 11 · Breads",
+"part": "m-breads",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "te338534b7e",
+"type": "text",
+"v": "Breads",
+"part": "m-breads",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "teb1e5e77d7",
+"type": "text",
+"v": "Extras · 2 oz each",
+"part": "m-breads",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i3d2b503c7f",
+"type": "image",
+"v": "assets/img/menu/breads.webp",
+"part": "m-breads",
+"tag": "img",
+"alt": "Cheese bread strips with marinara"
+},
+{
+"k": "t9449b70713",
+"type": "text",
+"v": "10 / 11 · Desserts",
+"part": "m-desserts",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t3cf2b9ae02",
+"type": "text",
+"v": "Desserts",
+"part": "m-desserts",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "i6eefb66521",
+"type": "image",
+"v": "assets/img/menu/desserts.webp",
+"part": "m-desserts",
+"tag": "img",
+"alt": "A giant chocolate chip cookie"
+},
+{
+"k": "te3472a3103",
+"type": "text",
+"v": "11 / 11 · Beverages",
+"part": "m-drinks",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t7e98f05e28",
+"type": "text",
+"v": "Beverages",
+"part": "m-drinks",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t8c6cd6a0bf",
+"type": "text",
+"v": "20 oz and 2 litre: Coca-Cola, Diet Coke, Dasani Water, Pibb Extra, Sprite, Coca-Cola Zero Sugar, Minute Maid Lemonade. Fountain drinks at select locations.",
+"part": "m-drinks",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ibbdc7d6fd8",
+"type": "image",
+"v": "assets/img/menu/drinks.webp",
+"part": "m-drinks",
+"tag": "img",
+"alt": "An ice-cold fountain drink"
+}
+]
+},
+"catering": {
+"name": "Catering",
+"title": "Pizza Catering, Wings & Pasta Trays | Sanpeggio’s Pizza",
+"description": "On-demand catering: 14 inch pizzas from $9.99, wings by the 50 and 100, pans of pasta and salad, subs and desserts.",
+"fields": [
+{
+"k": "t2a6fb515ee",
+"type": "text",
+"v": "On-demand catering menu",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t0206dd24a4",
+"type": "text",
+"v": "Bring the magic *to your celebrations.*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "teea74d33b2",
+"type": "text",
+"v": "Kids’ birthdays, game days, office lunches. Easy to plan, easy to serve, and always made with love.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tcdc57272ea",
+"type": "text",
+"v": "See the catering menu",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t6a9c51a059",
+"type": "text",
+"v": "Plan my party",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "tf4547decc3",
+"type": "text",
+"v": "The more you feed, \nthe less you pay.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t1e55d59026",
+"type": "text",
+"v": "Open the full menu",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t86d8d0394d",
+"type": "text",
+"v": "The catering menu",
+"part": "cmenu",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "te0bffab56d",
+"type": "text",
+"v": "Feed the *whole party.*",
+"part": "cmenu",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t663fa11c6f",
+"type": "text",
+"v": "24-hour notice preferred · Pick up only · [Order catering online](https://www.toasttab.com/catering/locations/53fc432e-1349-42b7-9bac-434a33791d4b)",
+"part": "cmenu",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t01b0a72131",
+"type": "text",
+"v": "Customize catering",
+"part": "plan",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t76faf640c1",
+"type": "text",
+"v": "Easy to plan, *easy to serve.*",
+"part": "plan",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "tb2fd62858d",
+"type": "text",
+"v": "Tell us how many people are coming and we’ll suggest the pack. Prefer to order online? Use the catering order page and pick your nearest store.",
+"part": "plan",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t94d6e41db0",
+"type": "text",
+"v": "Order catering online",
+"part": "plan",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t34d97bb9ce",
+"type": "text",
+"v": "Let’s plan *your party.*",
+"part": "plan",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t7a2dd5e038",
+"type": "text",
+"v": "Tell us about your event and the nearest store will help you plan it.",
+"part": "plan",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tcb68144960",
+"type": "text",
+"v": "Send my plan",
+"part": "plan",
+"tag": "button",
+"alt": ""
+}
+]
+},
+"offers": {
+"name": "Spin for a deal",
+"title": "Pizza, Wings & Pasta Deals | Sanpeggio’s Pizza",
+"description": "Sanpeggio’s offers: save $19 on family night, 2 large pizzas at $12 each, 50% off the 2nd pizza, wings or pasta, free delivery over $40 and free breadsticks.",
+"fields": [
+{
+"k": "t0a982cf336",
+"type": "text",
+"v": "This week · 5 deals",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t9f7113477f",
+"type": "text",
+"v": "Spin for *a deal.*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "ta99c0cb046",
+"type": "text",
+"v": "Flick the pizza or press spin. Wherever it stops, that slice is yours to save.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "te599397660",
+"type": "text",
+"v": "Spin it",
+"part": "top",
+"tag": "button",
+"alt": ""
+},
+{
+"k": "t327f57a013",
+"type": "text",
+"v": "See every deal",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "ibbcad50f1c",
+"type": "image",
+"v": "assets/img/pizza.webp",
+"part": "top",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "t4d7746304f",
+"type": "text",
+"v": "The slices",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t00e7ad3aef",
+"type": "text",
+"v": "All offers",
+"part": "ads",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tf49bf8de70",
+"type": "text",
+"v": "This week at *Sanpeggio’s.*",
+"part": "ads",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "tc841d6bdc8",
+"type": "text",
+"v": "The offers from our ads. Codes work on website and app orders; one code per order.",
+"part": "ads",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t301b4fd055",
+"type": "text",
+"v": "Every deal this week",
+"part": "deals",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t6ac05615df",
+"type": "text",
+"v": "Scratch, reveal, *save.*",
+"part": "deals",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "td258b08cd8",
+"type": "text",
+"v": "Scratch with your mouse or finger. Prefer to skip it? Press the card and it opens.",
+"part": "deals",
+"tag": "p",
+"alt": ""
+}
+]
+},
+"franchise": {
+"name": "Franchise",
+"title": "Franchise Opportunities | Sanpeggio’s Pizza",
+"description": "Join Sanpeggio’s family: 25 years of proven craft, a neighborhood-first model and full operational support.",
+"fields": [
+{
+"k": "t4ffa640ab8",
+"type": "text",
+"v": "Join Sanpeggio’s family",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t84e40c5527",
+"type": "text",
+"v": "Seven stores. *Your city next?*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "tb7e2088bd6",
+"type": "text",
+"v": "Sanpeggio’s began as one neighborhood kitchen and grew because people love real food, made by real hands. If you share that belief, there is a place for you at our table.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "td929aa55a2",
+"type": "text",
+"v": "years of craft",
+"part": "top",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t00870f5d78",
+"type": "text",
+"v": "stores",
+"part": "top",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "tc33f059b0c",
+"type": "text",
+"v": "family",
+"part": "top",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "tc1c051c491",
+"type": "text",
+"v": "Drop your pin",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t0edca25296",
+"type": "text",
+"v": "Why franchise with us",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "tbdeec6d37e",
+"type": "text",
+"v": "Happiness is *handmade.*",
+"part": "why",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t626a6f3bae",
+"type": "text",
+"v": "Four reasons, four boxes. Tap one to open it.",
+"part": "why",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t1b5fc06f65",
+"type": "text",
+"v": "Proven craft",
+"part": "why",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "tc64d7630a0",
+"type": "text",
+"v": "01 · Proven craft",
+"part": "why",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t411c5e4254",
+"type": "text",
+"v": "Neighborhood-first model",
+"part": "why",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t8896b2b1bd",
+"type": "text",
+"v": "02 · Neighborhood-first model",
+"part": "why",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t23347d80f6",
+"type": "text",
+"v": "Operational support",
+"part": "why",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t7edc49d387",
+"type": "text",
+"v": "03 · Operational support",
+"part": "why",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t1f3b49f6bf",
+"type": "text",
+"v": "Brand that matters",
+"part": "why",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t2c7ff3eded",
+"type": "text",
+"v": "04 · Brand that matters",
+"part": "why",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t27587e544e",
+"type": "text",
+"v": "**01 · Proven craft.** 25 years of recipes, process, and product standards.",
+"part": "why",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i8a98450f10",
+"type": "image",
+"v": "assets/img/pages/facade-banner.webp",
+"part": "s-look",
+"tag": "img",
+"alt": "A Sanpeggio’s restaurant building"
+},
+{
+"k": "t183972d210",
+"type": "text",
+"v": "What we look for",
+"part": "s-look",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t94a5a26f88",
+"type": "text",
+"v": "Partners who *care.*",
+"part": "s-look",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "td4cea0a80e",
+"type": "text",
+"v": "Local operators who value craft and community.",
+"part": "s-look",
+"tag": "li",
+"alt": ""
+},
+{
+"k": "t55a21a576a",
+"type": "text",
+"v": "Business partners committed to quality and service.",
+"part": "s-look",
+"tag": "li",
+"alt": ""
+},
+{
+"k": "tfe4dd0f12e",
+"type": "text",
+"v": "Financial readiness and local market understanding.",
+"part": "s-look",
+"tag": "li",
+"alt": ""
+},
+{
+"k": "t1ad0cc896b",
+"type": "text",
+"v": "Franchising",
+"part": "register",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t4920babaf7",
+"type": "text",
+"v": "Let’s talk about *your market.*",
+"part": "register",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t7cce149175",
+"type": "text",
+"v": "Type your city and watch your pin drop. Or write to us at [franchising@sanpeggiopizza.com](mailto:franchising@sanpeggiopizza.com).",
+"part": "register",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t3d86b4ad05",
+"type": "text",
+"v": "Register *an interest.*",
+"part": "register",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t373b32dbbf",
+"type": "text",
+"v": "franchising@sanpeggiopizza.com",
+"part": "register",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t2dacf65959",
+"type": "text",
+"v": "Submit",
+"part": "register",
+"tag": "button",
+"alt": ""
+}
+]
+},
+"locations": {
+"name": "Locations",
+"title": "Locations | Sanpeggio’s Pizza",
+"description": "Seven Sanpeggio’s Pizza stores: Valleydale, Trussville, Chelsea, Five Points South, Highway 150, Highway 280 and Pelham.",
+"fields": [
+{
+"k": "tf78c8b6761",
+"type": "text",
+"v": "Seven neighborhood kitchens",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "te0b8bd7767",
+"type": "text",
+"v": "Find your *Sanpeggio’s.*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "t02f826b8ee",
+"type": "text",
+"v": "Seven stores across the Birmingham area. Point at a store to find it on the map, then order, cater or get directions.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t00508c314d",
+"type": "text",
+"v": "See all stores",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t0eeec270d7",
+"type": "text",
+"v": "Order now",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "i8a98450f10",
+"type": "image",
+"v": "assets/img/pages/facade-banner.webp",
+"part": "top",
+"tag": "img",
+"alt": "A Sanpeggio’s Pizza restaurant building"
+},
+{
+"k": "i631d0602b8",
+"type": "image",
+"v": "assets/img/pages/franchise-banner.webp",
+"part": "top",
+"tag": "img",
+"alt": "A Sanpeggio’s Pizza storefront"
+}
+]
+},
+"gift-cards": {
+"name": "Gift cards",
+"title": "Gift Cards | Sanpeggio’s Pizza",
+"description": "Sanpeggio’s gift cards: buy one or check your balance at any of our seven locations.",
+"fields": [
+{
+"k": "tb65882d35e",
+"type": "text",
+"v": "Gift cards",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t4c227ae126",
+"type": "text",
+"v": "Give a little *handmade happiness.*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "t2f02b5550f",
+"type": "text",
+"v": "A Sanpeggio’s gift card is good for pizza, wings, pasta and more. Pick one up, or check your balance, at any of our locations.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tc38860a3ba",
+"type": "text",
+"v": "Buy now",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t18c720e3b5",
+"type": "text",
+"v": "Check balance",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "i4d08707eef",
+"type": "image",
+"v": "assets/img/pages/gift-banner.webp",
+"part": "top",
+"tag": "img",
+"alt": "A Sanpeggio’s gift card above a pizza"
+},
+{
+"k": "i548a8d92cb",
+"type": "image",
+"v": "assets/img/favs/hawaiian.webp",
+"part": "top",
+"tag": "img",
+"alt": "A Hawaiian Punch pizza"
+},
+{
+"k": "tc5b800d0b2",
+"type": "text",
+"v": "Gift card",
+"part": "gift",
+"tag": "b",
+"alt": ""
+},
+{
+"k": "t4a33e96bdf",
+"type": "text",
+"v": "Happiness is handmade",
+"part": "gift",
+"tag": "i",
+"alt": ""
+},
+{
+"k": "t7241dbcd48",
+"type": "text",
+"v": "Good at all seven Sanpeggio’s locations",
+"part": "gift",
+"tag": "b",
+"alt": ""
+},
+{
+"k": "td913bee6ea",
+"type": "text",
+"v": "Pizza · Wings · Pasta · Catering",
+"part": "gift",
+"tag": "i",
+"alt": ""
+},
+{
+"k": "tcc8daafd92",
+"type": "text",
+"v": "Move over the card, tap it to flip",
+"part": "gift",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tddaa9ce00a",
+"type": "text",
+"v": "The easiest *yes.*",
+"part": "gift",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "te48e695bbd",
+"type": "text",
+"v": "Birthdays, thank-yous, game days and “just because”. Buy a card or check its balance at any of our stores.",
+"part": "gift",
+"tag": "p",
+"alt": ""
+}
+]
+},
+"contact-us": {
+"name": "Contact us",
+"title": "CONTACT US | SANPEGGIO’S PIZZA",
+"description": "Contact Sanpeggio’s Pizza: send a message or call one of our seven stores.",
+"fields": [
+{
+"k": "t4832e45812",
+"type": "text",
+"v": "Contact us",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tb368aab729",
+"type": "text",
+"v": "Say hello to *your neighbors.*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "tf2ae5a60a1",
+"type": "text",
+"v": "Questions, feedback or a special request? Send a note, or call your nearest store.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t32d5db4c0f",
+"type": "text",
+"v": "Write to us",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t06a7fbf204",
+"type": "text",
+"v": "Find a store",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "i49cd87fa4c",
+"type": "image",
+"v": "assets/img/pages/franchise-45.webp",
+"part": "top",
+"tag": "img",
+"alt": "Two smiling Sanpeggio’s team members"
+},
+{
+"k": "i8a98450f10",
+"type": "image",
+"v": "assets/img/pages/facade-banner.webp",
+"part": "top",
+"tag": "img",
+"alt": "A Sanpeggio’s restaurant building"
+},
+{
+"k": "tf780344f4d",
+"type": "text",
+"v": "Call a store",
+"part": "write",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t41bfdf9981",
+"type": "text",
+"v": "Rather *talk?*",
+"part": "write",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t7769814d57",
+"type": "text",
+"v": "Pick your store to see its number.",
+"part": "write",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tb570021b0f",
+"type": "text",
+"v": "Jobs: [hr@sanpeggiopizza.com](mailto:hr@sanpeggiopizza.com)\nFranchising: [franchising@sanpeggiopizza.com](mailto:franchising@sanpeggiopizza.com)",
+"part": "write",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t585757c120",
+"type": "text",
+"v": "Send us *a message.*",
+"part": "write",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t2dacf65959",
+"type": "text",
+"v": "Submit",
+"part": "write",
+"tag": "button",
+"alt": ""
+}
+]
+},
+"join-team": {
+"name": "Join our team",
+"title": "Pizza Restaurant Jobs & Careers | Sanpeggio’s Pizza",
+"description": "Work with us at Sanpeggio’s Pizza. Apply online or email hr@sanpeggiopizza.com.",
+"fields": [
+{
+"k": "t89719e60bb",
+"type": "text",
+"v": "Work with us",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t9303ab9fe7",
+"type": "text",
+"v": "We’d love to have you *join our team!*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "t85dcaa4ffc",
+"type": "text",
+"v": "Please use the form below to apply. Feel free to send in your resume even if you don’t see the position you’re looking for listed.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ta356cc87fc",
+"type": "text",
+"v": "Apply now",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t7901314575",
+"type": "text",
+"v": "hr@sanpeggiopizza.com",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "i49cd87fa4c",
+"type": "image",
+"v": "assets/img/pages/franchise-45.webp",
+"part": "top",
+"tag": "img",
+"alt": "Two smiling Sanpeggio’s team members behind the counter"
+},
+{
+"k": "iacd094f349",
+"type": "image",
+"v": "assets/img/toss-shirt.webp",
+"part": "top",
+"tag": "img",
+"alt": "A pizza maker tossing dough"
+},
+{
+"k": "t68d70e596c",
+"type": "text",
+"v": "Careers",
+"part": "apply",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t57452accc5",
+"type": "text",
+"v": "Toss dough. *Make friends.*",
+"part": "apply",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t297a1bbd18",
+"type": "text",
+"v": "Also email us at [hr@sanpeggiopizza.com](mailto:hr@sanpeggiopizza.com).",
+"part": "apply",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "te2799f9dc0",
+"type": "text",
+"v": "Apply *here.*",
+"part": "apply",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t2dacf65959",
+"type": "text",
+"v": "Submit",
+"part": "apply",
+"tag": "button",
+"alt": ""
+}
+]
+},
+"loyalty": {
+"name": "Rewards",
+"title": "Pizza Rewards & Loyalty Program | Sanpeggio’s Pizza",
+"description": "Sanpeggio’s Rewards: earn points with every dollar; every 80 points is $5 off at any store.",
+"fields": [
+{
+"k": "t1365f2d051",
+"type": "text",
+"v": "Loyalty rewards",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tb7d76e2681",
+"type": "text",
+"v": "Your favorite pizza *now comes with rewards!*",
+"part": "top",
+"tag": "h1",
+"alt": ""
+},
+{
+"k": "t19d05d8b96",
+"type": "text",
+"v": "Become a member of our exclusive Rewards program today and start earning points with every dollar you spend!",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t0b81497c85",
+"type": "text",
+"v": "Sign up",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "tea4c58837e",
+"type": "text",
+"v": "Check rewards",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "ie32419c437",
+"type": "image",
+"v": "assets/img/pages/loyalty-banner.webp",
+"part": "top",
+"tag": "img",
+"alt": "A pizza slice topped with gold coins"
+},
+{
+"k": "i1cfb3dc089",
+"type": "image",
+"v": "assets/img/pages/loyalty-image.webp",
+"part": "top",
+"tag": "img",
+"alt": "The Sanpeggio’s chef mascot running with a slice among gold coins"
+},
+{
+"k": "t1dd6a17cb4",
+"type": "text",
+"v": "How it works",
+"part": "game",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t7b4f27cfdb",
+"type": "text",
+"v": "80 points = *$5 off.*",
+"part": "game",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t0e6d7a022f",
+"type": "text",
+"v": "For every 80 points you collect, enjoy a $5 discount on your next purchase. Best of all, these rewards can be redeemed at any of our stores. Join us and let us show our gratitude for your loyalty!",
+"part": "game",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t6bafc1c6e1",
+"type": "text",
+"v": "Create a rewards account",
+"part": "game",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t4d0d113082",
+"type": "text",
+"v": "Sanpeggio’s Rewards App coming soon.",
+"part": "game",
+"tag": "p",
+"alt": ""
+}
+]
+},
+"inside": {
+"name": "Inside the kitchen",
+"title": "Inside Sanpeggio's | Happiness is Handmade",
+"description": "Hand-tossed dough, patient sauces and honest toppings. Neighborhood pizza, handcrafted for 25 years.",
+"fields": [
+{
+"k": "ibbcad50f1c",
+"type": "image",
+"v": "assets/img/pizza.webp",
+"part": "top",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "t5a2d8eadc2",
+"type": "text",
+"v": "Our story",
+"part": "top",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t090a3c8078",
+"type": "text",
+"v": "Scroll",
+"part": "top",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t048a526478",
+"type": "text",
+"v": "25 years of handcrafting happiness.",
+"part": "top",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t68a017cc2b",
+"type": "text",
+"v": "For 25 years, we have been hand-tossing dough, simmering sauces, and choosing honest ingredients to bring warm, neighborhood pizza to your table.",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t651f614352",
+"type": "text",
+"v": "See how we make it",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "i86aaee3a53",
+"type": "image",
+"v": "assets/img/lady.webp",
+"part": "top",
+"tag": "img",
+"alt": "A woman in red sunglasses and a black shirt holding out an oversized pepperoni pizza"
+},
+{
+"k": "tccc616c7cc",
+"type": "text",
+"v": "25 years of handcrafting happiness",
+"part": "top",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t1186b2bd05",
+"type": "text",
+"v": "Explore how it's made",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t0eeec270d7",
+"type": "text",
+"v": "Order now",
+"part": "top",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t538178deb8",
+"type": "text",
+"v": "How we make it",
+"part": "make",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "td100e1df9d",
+"type": "text",
+"v": "Built by hand, *every single pie.*",
+"part": "make",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "tde9cc18de9",
+"type": "text",
+"v": "Hand-tossed dough, daily.",
+"part": "make",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "td0dcd8708c",
+"type": "text",
+"v": "Stretched by hand and thrown high, every morning.",
+"part": "make",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ta842e4ec91",
+"type": "text",
+"v": "Sauces stirred with patience.",
+"part": "make",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "t3369d1aed5",
+"type": "text",
+"v": "Spread in slow spirals, right to the edge.",
+"part": "make",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t7be17ea629",
+"type": "text",
+"v": "Real ingredients. Real taste.",
+"part": "make",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "tae5cdd42c8",
+"type": "text",
+"v": "A shower of mozzarella, then the toppings.",
+"part": "make",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ta6639ea141",
+"type": "text",
+"v": "Built your way.",
+"part": "make",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "t842ee1efc8",
+"type": "text",
+"v": "Out of the oven, the way you ordered it.",
+"part": "make",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tba2f6ff485",
+"type": "text",
+"v": "Drag across a video to scrub, hold it for slow motion.",
+"part": "make",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t6b5eed9f94",
+"type": "text",
+"v": "Swipe across a video to scrub, hold it for slow motion.",
+"part": "make",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "t781961bc81",
+"type": "text",
+"v": "Pause",
+"part": "make",
+"tag": "button",
+"alt": ""
+},
+{
+"k": "t426380ca98",
+"type": "text",
+"v": "Customize your pie",
+"part": "make",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "t7247da469e",
+"type": "text",
+"v": "Why Sanpeggio's",
+"part": "why",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t290c708c3a",
+"type": "text",
+"v": "Made like it's going to *our own family dinner.*",
+"part": "why",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "tc64a2aedc5",
+"type": "text",
+"v": "We start with what matters: fresh dough, thoughtful sauces, and toppings chosen for flavour and honest quality. Every pizza is made to order, and every order is prepared like it were going to our own family dinner. That care shows up in the crust, in the cheese pull, and in the smiles that come with every delivery.",
+"part": "why",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "t92c760f662",
+"type": "text",
+"v": "See the favorites",
+"part": "why",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "iacd094f349",
+"type": "image",
+"v": "assets/img/toss-shirt.webp",
+"part": "why",
+"tag": "img",
+"alt": "A Sanpeggio's pizza maker tossing dough high in the kitchen"
+},
+{
+"k": "te2910a63cd",
+"type": "text",
+"v": "years of hand-tossed, neighborhood pizza",
+"part": "why",
+"tag": "span",
+"alt": ""
+},
+{
+"k": "ifbee156c1b",
+"type": "image",
+"v": "assets/img/store.webp",
+"part": "why",
+"tag": "img",
+"alt": "A Sanpeggio's Pizza restaurant front"
+},
+{
+"k": "ta5e2fd5a05",
+"type": "text",
+"v": "Neighborhood favorites",
+"part": "favorites",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tcde4fd55d6",
+"type": "text",
+"v": "Can’t decide? *Try a favorite.*",
+"part": "favorites",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "tfcbd1e0c0d",
+"type": "text",
+"v": "Mr. Meaty",
+"part": "favorites",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "t5e75f194bb",
+"type": "text",
+"v": "Pepperoni, ham, bacon, beef and sausage.",
+"part": "favorites",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i2ccd64b3b9",
+"type": "image",
+"v": "assets/img/favs/mr-meaty.webp",
+"part": "favorites",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "t8e8ff87d61",
+"type": "text",
+"v": "Supreme",
+"part": "favorites",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "tc58837358c",
+"type": "text",
+"v": "Pepperoni, beef and sausage, mushrooms, green peppers and onion.",
+"part": "favorites",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "ib8999345a9",
+"type": "image",
+"v": "assets/img/favs/supreme.webp",
+"part": "favorites",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "t1a8619222b",
+"type": "text",
+"v": "Very Veggie",
+"part": "favorites",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "t3dd3966f6d",
+"type": "text",
+"v": "Mushroom, onions, green peppers, black olives and tomatoes.",
+"part": "favorites",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i91de7c7ff6",
+"type": "image",
+"v": "assets/img/favs/veggie.webp",
+"part": "favorites",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "t99408a39e1",
+"type": "text",
+"v": "Chicken Tikka Masala",
+"part": "favorites",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "tc9c6a468a2",
+"type": "text",
+"v": "Signature tikka masala sauce, tikka masala chicken, red onions, jalapeños and arugula.",
+"part": "favorites",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i2b098f04cc",
+"type": "image",
+"v": "assets/img/favs/tikka.webp",
+"part": "favorites",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "t6733cf3434",
+"type": "text",
+"v": "Hawaiian Punch",
+"part": "favorites",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "t670168e7e1",
+"type": "text",
+"v": "A melted medley of cheeses and sauce, topped with ham and pineapple.",
+"part": "favorites",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i548a8d92cb",
+"type": "image",
+"v": "assets/img/favs/hawaiian.webp",
+"part": "favorites",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "tb980f1d6dc",
+"type": "text",
+"v": "Chef’s Meatballs",
+"part": "favorites",
+"tag": "h3",
+"alt": ""
+},
+{
+"k": "t24bd002690",
+"type": "text",
+"v": "Our pizza chef Dan’s favorite, with meatballs, spinach, mushrooms and red onions.",
+"part": "favorites",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "i39050257ff",
+"type": "image",
+"v": "assets/img/favs/meatballs.webp",
+"part": "favorites",
+"tag": "img",
+"alt": ""
+},
+{
+"k": "ta70fb63f2d",
+"type": "text",
+"v": "See the full menu",
+"part": "favorites",
+"tag": "a",
+"alt": ""
+},
+{
+"k": "tb83c4cdafe",
+"type": "text",
+"v": "Reviews",
+"part": "loved",
+"tag": "p",
+"alt": ""
+},
+{
+"k": "tbc1a011d18",
+"type": "text",
+"v": "Loved across *the neighborhood.*",
+"part": "loved",
+"tag": "h2",
+"alt": ""
+},
+{
+"k": "t48d366ca33",
+"type": "text",
+"v": "The pizza was the best I’d ever had. The sauce was smooth, and they were very generous with the toppings. It was prepared fast and the staff were pleasant and helpful. Overall I think this is the best pizza experience I’ve had in years, and will definitely be coming back.",
+"part": "loved",
+"tag": "blockquote",
+"alt": ""
+},
+{
+"k": "t0940b922a4",
+"type": "text",
+"v": "Gail Sanchez",
+"part": "loved",
+"tag": "figcaption",
+"alt": ""
+},
+{
+"k": "ie0db39f121",
+"type": "image",
+"v": "assets/img/pie-red.webp",
+"part": "loved",
+"tag": "img",
+"alt": "A slice being lifted from a pepperoni pizza"
+}
+]
+}
+}

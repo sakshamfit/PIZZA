@@ -1,0 +1,48 @@
+/* The three logo chefs (js/crew.js): puppets that stand behind the tab bar, a toast, a sheet or the bottom edge. */
+#crew { position: fixed; left: 0; right: 0; bottom: 0; height: 0; z-index: 60; pointer-events: none; }
+/* beside a dish's picture: cut off at the picture's bottom edge */
+#crew.in-pic { clip-path: inset(-600px 0 0 0); }
+#crew.in-pic .chef.side .cf-say { bottom: 27%; }
+/* a chef is invisible unless it is popped up: hiding never depends on something else covering it */
+.chef { position: absolute; bottom: 0; --y: 104%; transform: translateY(var(--y)); visibility: hidden; opacity: 0; transition: transform .4s cubic-bezier(.5, 0, .75, 0), left 0s, opacity .2s .1s, visibility 0s .4s; will-change: transform, left; }
+.chef.is-peek, .chef.is-pop { visibility: visible; opacity: 1; transition: transform .55s cubic-bezier(.34, 1.45, .5, 1), left var(--walk, 0s) linear, opacity .12s, visibility 0s; }
+.chef.is-hide { --y: 104%; }
+.chef.is-gone { transition: none !important; }
+.chef.is-peek { --y: 60%; }
+.chef.is-pop { --y: 24%; }
+.cf-bob, .cf-flip { position: absolute; inset: 0; transform-origin: 50% 100%; }
+.cf-bob { animation: cfSway 3.4s ease-in-out infinite; animation-delay: var(--bd, 0s); }
+.chef.flip .cf-flip { transform: scaleX(-1); }
+.cf-fig { position: absolute; left: 0; top: 0; transform: scale(var(--k, .2)); transform-origin: 0 0; filter: drop-shadow(0 6px 10px rgba(77, 32, 28, .22)); }
+.cf-fig img { position: absolute; max-width: none; user-select: none; -webkit-user-drag: none; }
+/* the chefs at the bottom never catch taps; only the tracker scene's chefs are tappable */
+/* faces */
+.cf-eye { animation: cfBlink 4.6s infinite; animation-delay: var(--bd, 0s); transform-origin: 50% 55%; }
+.cf-brow { transition: transform .25s; }
+.chef.talk .cf-brow { transform: translateY(-8px); }
+.cf-hat { transition: transform .4s cubic-bezier(.34, 1.45, .5, 1); }
+.chef.talk .cf-hat { animation: cfHat 1s ease-in-out; }
+.chef.talk .cf-arm { animation: cfWave .9s ease-in-out 2; }
+.chef.hop .cf-bob { animation: cfHop .7s cubic-bezier(.34, 1.45, .5, 1); }
+.chef.spin .cf-bob { animation: cfSpin .8s cubic-bezier(.34, 1.3, .5, 1); }
+.chef.walking .cf-bob { animation: cfWalk .46s ease-in-out infinite; }
+@keyframes cfBlink { 0%, 91%, 100% { transform: scaleY(1); } 94% { transform: scaleY(.08); } 96% { transform: scaleY(1); } 97.5% { transform: scaleY(.08); } }
+@keyframes cfSway { 50% { transform: rotate(1.8deg); } }
+@keyframes cfHop { 40% { transform: translateY(-16%) rotate(-4deg); } 70% { transform: translateY(2%) rotate(1deg); } }
+@keyframes cfSpin { 50% { transform: translateY(-14%) rotate(-10deg) scale(1.05); } }
+@keyframes cfWalk { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-5%) rotate(3deg); } }
+@keyframes cfHat { 25% { transform: translateY(-14px) rotate(-14deg); } 55% { transform: translateY(-4px) rotate(8deg); } }
+@keyframes cfWave { 25% { transform: rotate(-16deg); } 75% { transform: rotate(10deg); } }
+/* speech bubble */
+.cf-say { position: absolute; left: 50%; bottom: calc(100% - 4px); translate: calc(-50% + var(--sx, 0px)) 0; width: max-content; max-width: min(230px, 70vw); padding: 9px 13px; border-radius: 16px; background: #FFF8EA; color: #4D201C; border: 2px solid #4D201C; font: 600 13px/1.3 var(--font-inter), Inter, system-ui, sans-serif; text-align: center; box-shadow: 0 8px 18px rgba(77, 32, 28, .2); opacity: 0; scale: .6; transform-origin: 50% 100%; transition: opacity .2s, scale .35s cubic-bezier(.34, 1.45, .5, 1); pointer-events: none; }
+.cf-say::after { content: ""; position: absolute; left: calc(50% - var(--sx, 0px)); top: 100%; width: 12px; height: 12px; background: #FFF8EA; border: 2px solid #4D201C; border-top: 0; border-left: 0; translate: -50% -50%; rotate: 45deg; }
+.cf-say.on { opacity: 1; scale: 1; }
+.cf-say.tap { pointer-events: auto; cursor: pointer; background: #FFE9BD; }
+.chef-pick { outline: 3px solid #E30613; outline-offset: 3px; animation: pickPulse 1.2s ease-in-out 3; }
+@keyframes pickPulse { 50% { outline-offset: 7px; } }
+@media (prefers-reduced-motion: reduce) { .cf-bob, .cf-eye, .chef.talk .cf-hat, .chef.talk .cf-arm { animation: none !important; } .chef { transition-duration: .01ms !important; } }
+
+/* bubble beside the chef (above a tall sheet) */
+.chef.side .cf-say { left: calc(100% - 14px); bottom: 38%; translate: 0 0; transform-origin: 0 100%; }
+.chef.side .cf-say::after { left: 0; top: 72%; translate: -50% -50%; rotate: 135deg; }
+.cf-add { display: inline-block; margin-left: 4px; padding: 3px 9px; border-radius: 999px; background: #E30613; color: #fff; font: 700 12px/1.25 var(--font-inter), Inter, system-ui, sans-serif; letter-spacing: .02em; white-space: nowrap; vertical-align: 1px; }
